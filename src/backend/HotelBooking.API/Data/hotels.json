@@ -1,0 +1,20 @@
+[
+  {
+    "HotelId": 1,
+    "HotelName": "Hotel Paradise",
+    "Address": "123 Ocean Drive, Miami, FL 33139",
+    "Image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+  },
+  {
+    "HotelId": 2,
+    "HotelName": "Hotel Royal",
+    "Address": "456 King Street, New York, NY 10001",
+    "Image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800"
+  },
+  {
+    "HotelId": 3,
+    "HotelName": "Hotel Grand",
+    "Address": "789 Grand Boulevard, Los Angeles, CA 90001",
+    "Image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800"
+  }
+]

@@ -1,0 +1,51 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: hotelbooking_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: HotelBooking@2025
+      MYSQL_DATABASE: HotelBookingDb
+      MYSQL_USER: hotelbooking
+      MYSQL_PASSWORD: HotelBooking@2025
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ../src/backend/HotelBooking.API
+      dockerfile: Dockerfile
+    container_name: hotelbooking_api
+    restart: unless-stopped
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Server=mysql;Port=3306;Database=HotelBookingDb;User=hotelbooking;Password=HotelBooking@2025;
+      - AllowedOrigins=http://localhost:5173
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ../src/frontend/hotel-booking-ui
+      dockerfile: Dockerfile
+    container_name: hotelbooking_ui
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  mysql_data:

@@ -1,0 +1,74 @@
+[
+  {
+    "RoomId": 1,
+    "HotelId": 1,
+    "RoomTitle": "Ocean View Suite",
+    "FromDate": "2025-01-01T00:00:00",
+    "ToDate": "2025-12-31T00:00:00",
+    "RentPerDay": 250.00
+  },
+  {
+    "RoomId": 2,
+    "HotelId": 1,
+    "RoomTitle": "Deluxe Double Room",
+    "FromDate": "2025-03-01T00:00:00",
+    "ToDate": "2025-11-30T00:00:00",
+    "RentPerDay": 150.00
+  },
+  {
+    "RoomId": 3,
+    "HotelId": 1,
+    "RoomTitle": "Family Suite",
+    "FromDate": "2025-06-01T00:00:00",
+    "ToDate": "2025-08-31T00:00:00",
+    "RentPerDay": 350.00
+  },
+  {
+    "RoomId": 4,
+    "HotelId": 2,
+    "RoomTitle": "Executive Suite",
+    "FromDate": "2025-01-01T00:00:00",
+    "ToDate": "2025-12-31T00:00:00",
+    "RentPerDay": 400.00
+  },
+  {
+    "RoomId": 5,
+    "HotelId": 2,
+    "RoomTitle": "Standard Room",
+    "FromDate": "2025-04-01T00:00:00",
+    "ToDate": "2025-10-31T00:00:00",
+    "RentPerDay": 120.00
+  },
+  {
+    "RoomId": 6,
+    "HotelId": 2,
+    "RoomTitle": "Penthouse Suite",
+    "FromDate": "2025-07-01T00:00:00",
+    "ToDate": "2025-09-30T00:00:00",
+    "RentPerDay": 750.00
+  },
+  {
+    "RoomId": 7,
+    "HotelId": 3,
+    "RoomTitle": "Hollywood Suite",
+    "FromDate": "2025-01-01T00:00:00",
+    "ToDate": "2025-12-31T00:00:00",
+    "RentPerDay": 300.00
+  },
+  {
+    "RoomId": 8,
+    "HotelId": 3,
+    "RoomTitle": "Classic Room",
+    "FromDate": "2025-02-01T00:00:00",
+    "ToDate": "2025-11-30T00:00:00",
+    "RentPerDay": 100.00
+  },
+  {
+    "RoomId": 9,
+    "HotelId": 3,
+    "RoomTitle": "Poolside Cabana",
+    "FromDate": "2025-05-01T00:00:00",
+    "ToDate": "2025-09-30T00:00:00",
+    "RentPerDay": 200.00
+  }
+]
